@@ -1,0 +1,12 @@
+shiny
+shinydashboard
+DT
+dplyr
+purrr
+stringr
+jsonlite
+mongolite
+lubridate
+ggplot2
+scales
+fs

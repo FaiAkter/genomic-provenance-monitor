@@ -1,0 +1,17 @@
+setwd("/Users/fairuzchowdhury/Downloads/provenance_monitor_project")
+setwd("/Users/fairuzchowdhury/Downloads/provenance_monitor_project")
+install.packages(c(#
+  "shiny", "shinydashboard", "DT", "dplyr", "purrr", "stringr",#
+  "jsonlite", "mongolite", "lubridate", "ggplot2", "scales", "fs"#
+))
+install.packages(c(#
+  "shiny", "shinydashboard", "DT", "dplyr", "purrr", "stringr",#
+  "jsonlite", "mongolite", "lubridate", "ggplot2", "scales", "fs"#
+))
+install.packages(c(#
+  "shiny", "shinydashboard", "DT", "dplyr", "purrr", "stringr",#
+  "jsonlite", "mongolite", "lubridate", "ggplot2", "scales", "fs"#
+))
+shiny::runApp(".")
+Rscript scripts/01_seed_mongodb.R
+shiny::runApp(".")

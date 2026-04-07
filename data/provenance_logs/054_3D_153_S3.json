@@ -1,0 +1,61 @@
+{
+  "@context": "http://www.w3.org/ns/prov#",
+  "@id": "urn:uuid:cbc98961-b848-45b5-a951-063a7234f41f",
+  "@type": "Activity",
+  "label": "Processament complet de 3D_153_S3",
+  "startTime": "2026-04-01T07:05:00Z",
+  "endTime": "2026-04-01T07:08:37Z",
+  "executionNode": "snorlax",
+  "sourceDirectory": "/data/input/",
+  "destinationDirectory": "/data/output/3D_153_S3",
+  "wasAssociatedWith": [
+    {
+      "@type": "SoftwareAgent",
+      "label": "seqfu",
+      "version": "1.24.1"
+    },
+    {
+      "@type": "SoftwareAgent",
+      "label": "sha256sum",
+      "version": "sha256sum (GNU coreutils) 8.32"
+    },
+    {
+      "@type": "SoftwareAgent",
+      "label": "Pipeline Nextflow fastq_prov",
+      "repository": "local",
+      "commitId": "N/A",
+      "revision": "24.10.4"
+    },
+    {
+      "@id": "urn:person:lab_manager",
+      "@type": "Person",
+      "label": "Usuari executor: anna.toedt",
+      "actedOnBehalfOf": {
+        "@id": "https://ror.org/01y990p52",
+        "@type": "Organization",
+        "label": "La Salle"
+      }
+    }
+  ],
+  "generated": [
+    {
+      "@type": "Entity",
+      "label": "Verificació SHA256",
+      "description": "Resultat de la comprovació de checksum a destí",
+      "value": "OK"
+    },
+    {
+      "@type": "Entity",
+      "label": "Verificació Seqfu",
+      "description": "Resultat de la comprovació d'integritat del format FASTQ",
+      "value": "OK PE"
+    },
+    {
+      "@type": "Entity",
+      "label": "FASTQ Files",
+      "totalSizeBytes": "3546812013",
+      "category": "Exome",
+      "fileCount": "6"
+    }
+  ]
+}

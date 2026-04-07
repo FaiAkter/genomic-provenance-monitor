@@ -1,0 +1,11 @@
+.Rhistory
+.RData
+.Rproj.user/
+.Rproj
+.Ruserdata
+.Renviron
+.Rprofile
+*.Rproj
+renv/library/
+renv/staging/
+mongod.log
